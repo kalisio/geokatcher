@@ -1,13 +1,20 @@
 # geoKatcher
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/geokatcher?sort=semver&label=latest)](https://github.com/kalisio/geokatcher/releases)
-[![CI](https://github.com/kalisio/geokatcher/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/geokatcher/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-geokatcher&metric=alert_status&token=sqb_cd30e069e54f792c73676aab535cf782ad32c4a0)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-geokatcher)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-geokatcher&metric=software_quality_maintainability_issues&token=sqb_cd30e069e54f792c73676aab535cf782ad32c4a0)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-geokatcher)
-[![Coverage](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-geokatcher&metric=coverage&token=sqb_cd30e069e54f792c73676aab535cf782ad32c4a0)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-geokatcher)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Kalisio geofencing service**
+
+
+> [!IMPORTANT]
+> This service has moved to the [`service-ekosystem`](https://github.com/kalisio/service-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/service-geokatcher`](https://github.com/kalisio/service-ekosystem/tree/master/packages/service-geokatcher) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 **geoKatcher** is a service that allows to monitor geofences between two layers of geospatial data.<br>
 for now only the following sources are supported:
@@ -319,3 +326,20 @@ For example:
 - When updating the ``monitor.action``, it is necessary to provide ``additionalProperties`` (if specified) again. Otherwise, it will be assumed that the user wants to remove the field.
 
 These constraints apply only if the specific part of the monitor is being updated. If you do not update ``monitor.action`` in the request body, you do not need to provide the ``additionalProperties`` field. The same applies to the ``layerElement`` filters.
+
+</details>
+
+## License
+
+Licensed under the [MIT license](LICENSE.md).
+
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
+
+
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
